@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "title": "NeuroShield",
+      "category": "Security / AI/ML",
+      "stack": ["Python", "Flask", "React", "Scikit-Learn"],
+      "description": [
+        "ML-powered web threat detection with automated IP blocking.",
+        "Flask backend serving models; React dashboard for monitoring.",
+        "Alerting and rules to harden perimeter security."
+      ],
+      "links": {}
+    },
+    {
+      "title": "AI-Based Disease Predictor",
+      "category": "AI/ML",
+      "stack": ["Python", "Streamlit", "Scikit-Learn"],
+      "description": [
+        "Three classifiers ensemble; ~85%+ accuracy across datasets.",
+        "Interactive Streamlit UI for inputs and results.",
+        "Pipeline with preprocessing and evaluation metrics."
+      ],
+      "links": {}
+    },
+    {
+      "title": "Data Analysis Dashboard",
+      "category": "Data",
+      "stack": ["Python", "Pandas", "Matplotlib", "Seaborn"],
+      "description": [
+        "Exploratory analysis with filters and interactive charts.",
+        "Modular EDA scripts to derive insights and KPIs.",
+        "Reproducible notebooks and exportable visuals."
+      ],
+      "links": {}
+    },
+    {
+      "title": "Student Task Manager",
+      "category": "Web",
+      "stack": ["React", "Node.js", "Express", "MySQL"],
+      "description": [
+        "Full‑stack CRUD app with auth and roles.",
+        "Responsive UI with task filters and status.",
+        "REST API with validation and SQL queries."
+      ],
+      "links": {}
+    },
+    {
+      "title": "Sales Data Dashboard & Outbound Playbooks",
+      "category": "SalesOps/Marketing",
+      "stack": ["Power BI", "Tableau", "CRM"],
+      "description": [
+        "KPIs, cadences, and A/B tests to improve outreach.",
+        "Lead funnel tracking integrated with CRM tools.",
+        "Templates and playbooks for repeatable campaigns."
+      ],
+      "links": {}
+    }
+  ]
+}
+

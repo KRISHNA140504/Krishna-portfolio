@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "company": "Eduonix",
+      "role": "Sales & HR Intern",
+      "period": "Mar–May 2024",
+      "bullets": [
+        "Operated CRM (LeadSquared) for lead tracking and outreach.",
+        "Coordinated interviews and optimized outbound cadences and scripts.",
+        "Contributed to higher response rates via A/B testing of messaging."
+      ]
+    },
+    {
+      "company": "Training",
+      "role": "Python/Software Intern",
+      "period": "Jun–Jul 2025",
+      "bullets": [
+        "Practiced Python/OOP fundamentals with production-style patterns.",
+        "Wrote SQL queries and optimized performance (e.g., index tuning).",
+        "Built small services integrating REST and databases."
+      ]
+    },
+    {
+      "company": "Training",
+      "role": "Data/Business Intern",
+      "period": "2025",
+      "bullets": [
+        "Developed KPI dashboards and automated reporting.",
+        "Performed EDA and created visualizations for decision-making.",
+        "Streamlined data collection reducing reporting time by ~30%."
+      ]
+    }
+  ]
+}
+

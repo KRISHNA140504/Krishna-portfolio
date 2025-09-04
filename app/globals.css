@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1020;
+  --fg: #e8ebf7;
+  --muted: #9aa3b2;
+  --accent: #6ea8fe;
+  --accent-contrast: #0b1020;
+}
+
+.light {
+  --bg: #ffffff;
+  --fg: #0b1020;
+  --muted: #5b6472;
+  --accent: #3b82f6;
+  --accent-contrast: #ffffff;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  @apply bg-bg text-fg antialiased;
+}
+
+/* Focus styles */
+:where(a, button, [role='button'], input, select, textarea):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 0.25rem;
+}
+
+/* Card tilt utility */
+.tilt {
+  transition: transform 200ms ease, box-shadow 200ms ease;
+  will-change: transform;
+}
+.tilt:hover {
+  transform: translateY(-2px) rotateX(0.5deg) rotateY(-0.5deg);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* NProgress */
+#nprogress { pointer-events: none; }
+#nprogress .bar { background: var(--accent); position: fixed; z-index: 1031; top: 0; left: 0; width: 100%; height: 2px; }
+

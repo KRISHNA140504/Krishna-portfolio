@@ -1,0 +1,12 @@
+{
+  "groups": {
+    "Languages": ["Python", "Java", "C++", "SQL", "JavaScript"],
+    "Frontend": ["React", "TailwindCSS", "Next.js"],
+    "Backend": ["Node.js", "Express", "Flask", "Django"],
+    "Data/ML": ["Pandas", "NumPy", "Scikit-Learn", "TensorFlow (exposure)", "Streamlit"],
+    "Databases": ["MySQL", "Postgres", "SQLite"],
+    "Tools": ["Git", "GitHub", "Tableau", "Power BI", "OpenCV"],
+    "CRM/Marketing": ["LeadSquared", "HubSpot (basics)"]
+  }
+}
+

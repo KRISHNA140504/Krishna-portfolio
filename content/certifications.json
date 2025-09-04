@@ -1,0 +1,12 @@
+{
+  "items": [
+    { "title": "AI Product Management", "issuer": "Duke University", "year": "", "url": "", "domain": "Product/PM" },
+    { "title": "Digital Product Management", "issuer": "University of Virginia", "year": "", "url": "", "domain": "Product/PM" },
+    { "title": "AWS Machine Learning Foundations", "issuer": "AWS", "year": "", "url": "", "domain": "Cloud/ML" },
+    { "title": "Java Programming", "issuer": "NPTEL", "year": "", "url": "", "domain": "Programming" },
+    { "title": "MySQL", "issuer": "Coursera", "year": "", "url": "", "domain": "Data" },
+    { "title": "Data Science Bootcamp", "issuer": "365 Careers", "year": "", "url": "", "domain": "DS/ML" },
+    { "title": "100 Days of Code", "issuer": "", "year": "", "url": "", "domain": "Programming" }
+  ]
+}
+
